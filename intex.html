@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div class="quiz-header">
+            <h1>Knowledge Challenge</h1>
+            <p>Test your knowledge with this interactive quiz. Get instant feedback on each answer!</p>
+            <div class="quiz-progress">
+                <div class="quiz-progress-bar" id="progressBar"></div>
+            </div>
+        </div>
+
+        <div class="quiz-body">
+            <!-- Question screen -->
+            <div id="questionScreen">
+                <div class="question-container">
+                    <div class="question-number" id="questionNumber">Question 1 of 10</div>
+                    <div class="question-text" id="questionText"></div>
+                    <div class="options-container" id="optionsContainer"></div>
+                </div>
+                <div class="feedback-container" id="feedbackContainer">
+                    <div class="feedback-text" id="feedbackText"></div>
+                    <div class="feedback-explanation" id="feedbackExplanation"></div>
+                </div>
+            </div>
+
+            <!-- Results screen -->
+            <div class="results-container" id="resultsScreen">
+                <h2 class="results-title">Quiz Completed!</h2>
+                <div class="final-score" id="finalScore">0/10</div>
+                <div class="score-message" id="scoreMessage">Keep practicing to improve your score!</div>
+                <div class="results-details">
+                    <h3>Your Results</h3>
+                    <div id="resultsDetails"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="quiz-footer">
+            <div class="score-container">
+                Score: <span class="score-value" id="currentScore">0</span>
+            </div>
+            <button class="btn btn-next" id="nextButton">
+                Next Question <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+            </button>
+            <button class="btn btn-restart" id="restartButton">
+                <i class="fas fa-redo" style="margin-right: 8px;"></i> Restart Quiz
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
